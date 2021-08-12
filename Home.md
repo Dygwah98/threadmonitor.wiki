@@ -1,6 +1,6 @@
 # Welcome to the threadmonitor wiki!
 
-This wiki is just a stub, to be expanded soon.
+This wiki is just a stub, to be expanded.
 
 ## Changelog:
 
