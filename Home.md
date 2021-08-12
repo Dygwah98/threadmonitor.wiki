@@ -1,6 +1,8 @@
-Welcome to the threadmonitor wiki!
+# Welcome to the threadmonitor wiki!
 
-Changelog:
+This wiki is just a stub, to be expanded soon.
+
+## Changelog:
 
 2021/08/06 
 - in _StopAndPlay.run(), shared access to controller.isStopped and controller.step was not protected with locks.
