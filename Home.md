@@ -4,7 +4,7 @@ This wiki is just a stub, to be expanded soon.
 
 ## Changelog:
 
-2021/08/06 
+**2021/08/06 **
 - in _StopAndPlay.run(), shared access to controller.isStopped and controller.step was not protected with locks.
   SOLVED by creating the method Controller.checkIfStopped(checkStepsToo : bool) and changing the _StopAndPlay.run() method slightly
 - for every instance of the wrapper Lock class, a _StopAndPlay instance is created; this creates unnecessary overhead since they're supposed to be all synchronized
@@ -14,7 +14,7 @@ This wiki is just a stub, to be expanded soon.
 - the update of isStopped via button clicking is still unsynchronized, may need some work
 - occasional crashes on stressTest, still need to identify the cause
 
-2021/08/11
+**2021/08/11**
 - integrated Sphinx for docs autogeneration:
 	- added Sphinx to pipenv dependencies
 	- created docs folder with minimal configuration
